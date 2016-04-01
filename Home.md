@@ -15,6 +15,7 @@ den & att implementera kod så att huvudanvändaren kan ha statistiköversikt ö
 - Bootstrap
 - Javascript
 - NodeJs
+- SocketIo
 - ChartJs
 - MongoDB
 
