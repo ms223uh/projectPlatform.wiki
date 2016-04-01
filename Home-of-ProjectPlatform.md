@@ -21,7 +21,7 @@ den & att implementera kod så att huvudanvändaren kan ha statistiköversikt ö
 ***
 
 
-Baskrav
+[Baskrav](https://github.com/ms223uh/projectPlatform/wiki/Baskrav)
 
 Risklista
 
