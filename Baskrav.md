@@ -1,4 +1,3 @@
-### Platform
 |ID|Krav|Info|Priotet|Tillagd|Senast ändring|Status|
 |----|----|-------|------|------|------|------|
 |1|Allmänt|Inloggningssida|Hög|1/4-2016|NA|-|
