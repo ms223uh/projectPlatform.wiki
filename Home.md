@@ -26,4 +26,4 @@ den & att implementera kod så att huvudanvändaren kan ha statistiköversikt ö
 
 [Risklista](https://github.com/ms223uh/projectPlatform/wiki/Risklista)
 
-Iterationer & Tidsrapport
+[Iterationer & Tidsrapport](https://github.com/ms223uh/projectPlatform/wiki/Iterationer-&-Tidsrapport)
