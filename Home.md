@@ -2,7 +2,7 @@
 
 Idag finns det många plattformar/applikationer på marknaden som: Google Drive, OneDrive,
 Box etc. där folk kan ladda upp & dela sina filer med andra användare. Dessa tjänster är väldigt
-populära, men det är en sak de saknar. Statistik ­ idag kan man inte se någon statistik över sina
+populära, men det är en sak de saknar. Statistik,­ idag kan man inte se någon statistik över sina
 filer, vilket är intressant för den användargruppen som skulle vilja utvecklas beroende på vad
 deras kund uppskattar.
 Så min uppgift är att skapa en plattform likt de jag redan har nämnt, sätta min egna prägel på
