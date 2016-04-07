@@ -1,10 +1,10 @@
 |ID|Krav|Info|Priotet|Tillagd|Senast ändring|Status|
 |----|----|-------|------|------|------|------|
 |BK1|Allmänt|Inloggningssida|Hög|1/4-2016|NA|-|
-|BK2|Allmänt|Huvudsida|Hög|1/4-2016|NA|-|
+|BK2|Allmänt|Huvudsida|Hög|1/4-2016|7/4-2016|Påbörjad|
 |BK3|Allmänt|Chat för varje projekt|Medel|1/4-2016|NA|-|
 |BK4|Allmänt|Man kan enbart se huvudsida/data om man är inloggad|Hög|1/4-2016|NA|-|
-|BK5|Admin|Ska kunna ladda upp filer|Hög|1/4-2016|NA|-|
+|BK5|Admin|Ska kunna ladda upp filer|Hög|1/4-2016|7/4-2016|Påbörjad|
 |BK6|Admin|Ska kunna se statistik över specifik fil|Hög|1/4-2016|NA|-|
 |BK7|Admin|Ska kunna skapa ett nytt projekt|Hög|1/4-2016|NA|-|
 |BK8|Admin|Ska kunna skapa en ny användare|Hög|1/4-2016|NA|-|
