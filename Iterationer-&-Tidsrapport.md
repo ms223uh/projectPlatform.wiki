@@ -6,4 +6,17 @@
 |1/4-2016|-|Dokumentation|Fixade Github Wiki|-|3.25h|
 ||||||
 |||||Tid iteration|6.25h|
-|||||Tid projekt||
+|||||Tid projekt|6.25h|
+
+
+**Iteration 2**  _- Vecka 14_
+
+|Datum|Krav|Typ|Info|Uppskattad tid|Verklig tid|
+|----|----|-------|------|------|------|
+|5/4-2016|BK2|Kod|Byggde upp ett skelett för sidan|4|8h|
+|6/4-2016|BK2|Kod|Bråkade med {{outlet}}'s i EmberJs|-|6h|
+|7/4-2016|BK2|Kod|Bråkade med {{outlet}}'s i EmberJs|1|1h|
+|6/4-2016|BK5|Research & Kod|Installerat olika moduler via npm för Ember-upload i olika varianter|2|6h|
+||||||
+|||||Tid iteration|21h|
+|||||Tid projekt|6.25h|
