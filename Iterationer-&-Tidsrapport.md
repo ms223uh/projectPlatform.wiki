@@ -26,7 +26,7 @@
 
 |Datum|Krav|Typ|Info|Uppskattad tid|Verklig tid|
 |----|----|-------|------|------|------|
-|12/4-2016|BK2|Kod|Omkonstruktion! Gick från EmberJs till NodeJs & EJs |6|5h|
+|11/4-2016|BK2|Kod|Omkonstruktion! Gick från EmberJs till NodeJs & EJs |6|5h|
 ||||||
 |||||Tid iteration|-|
 |||||Tid projekt|27.25h|
