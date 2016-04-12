@@ -19,4 +19,14 @@
 |7/4-2016|BK5|Research & Kod|Installerat olika moduler via npm för Ember-upload i olika varianter|2|6h|
 ||||||
 |||||Tid iteration|21h|
-|||||Tid projekt|6.25h|
+|||||Tid projekt|27.25h|
+
+
+**Iteration 2**  _- Vecka 14_
+
+|Datum|Krav|Typ|Info|Uppskattad tid|Verklig tid|
+|----|----|-------|------|------|------|
+|12/4-2016|BK2|Kod|Omkonstruktion! Gick från EmberJs till NodeJs & EJs |6|5h|
+||||||
+|||||Tid iteration|-|
+|||||Tid projekt|27.25h|
