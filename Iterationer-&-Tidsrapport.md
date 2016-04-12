@@ -22,7 +22,7 @@
 |||||Tid projekt|27.25h|
 
 
-**Iteration 2**  _- Vecka 14_
+**Iteration 3**  _- Vecka 15_
 
 |Datum|Krav|Typ|Info|Uppskattad tid|Verklig tid|
 |----|----|-------|------|------|------|
